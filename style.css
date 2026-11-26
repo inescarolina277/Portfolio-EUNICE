@@ -1,22 +1,25 @@
-
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
-.verde { background-color: #78aa42; }
-.azul { background-color: #0066a8; }
-.vermelho { background-color: #d53936; }
-.amarelo { background-color: #febf33; }
 
+:root {
+  --verde: #78aa42;
+  --azul: #0066a8;
+  --vermelho: #d53936;
+  --amarelo: #febf33;
+}
 
 body {
   font-family: 'Montserrat', sans-serif;
   background-color: #f4f2ec;
   color: #0a0203;
 }
- .header {
-  padding: 24px 80px;
+
+/* ---------- CABEÇALHO ---------- */
+.header {
+  padding: 24px 30px;
 }
 
 .logo img {
@@ -24,58 +27,63 @@ body {
   height: auto;
 }
 
+/* ---------- HERO ---------- */
 .hero {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 60px 80px;
+  padding: 60px 30px;
   min-height: 400px;
 }
- 
 
 .hero-cartoes {
   width: 50%;
   height: 280px;
 }
- 
 
 .hero-texto {
   width: 40%;
 }
- 
+
 .hero-etiqueta {
-  color: #d53936;
+  color: var(--vermelho);
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 1px;
   margin-bottom: 14px;
 }
- 
+
 .hero-texto h1 {
   font-size: 56px;
   font-weight: 600;
   line-height: 1.1;
   margin-bottom: 20px;
 }
- 
+
 .hero-descricao {
   font-size: 15px;
-  color: #555884;
+  color: #555555;
   line-height: 1.5;
 }
- 
 
+/* ---------- BARRA DE CORES ---------- */
 .barra-cores {
   display: flex;
   height: 5px;
 }
- 
+
 .barra-cores div {
   flex: 1;
 }
- 
+
+.verde { background-color: var(--verde); }
+.azul { background-color: var(--azul); }
+.vermelho { background-color: var(--vermelho); }
+.amarelo { background-color: var(--amarelo); color: #0a0203; }
+
+/* ---------- FILTROS ---------- */
 .filtros {
-  padding: 30px 80px;
+  padding: 30px 30px 20px 30px;
 }
 
 .filtros h2 {
@@ -90,6 +98,7 @@ body {
   border: 1px solid #cccccc;
   border-radius: 25px;
   background-color: #ffffff;
+  font-family: inherit;
   font-size: 12px;
   margin-bottom: 20px;
 }
@@ -117,11 +126,59 @@ body {
   border: 1px solid #cccccc;
   border-radius: 25px;
   background-color: #ffffff;
-    font-size: 11px;
+  font-family: inherit;
+  font-size: 11px;
   font-weight: 500;
   cursor: pointer;
 }
 
+.botao.ativo {
+  background-color: var(--verde);
+  border-color: var(--verde);
+  color: #ffffff;
+}
 
+/* ---------- ATIVIDADES ---------- */
+.atividades {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 48px 20px;
+  padding: 20px 30px 60px 30px;
+}
 
- 
+.atividade img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  display: block;
+  margin-bottom: 14px;
+}
+
+.atividade h3 {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.etiquetas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.etiqueta-cor {
+  padding: 5px 9px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.etiqueta-cinza {
+  padding: 4px 9px;
+  border: 1px solid #cccccc;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 500;
+  color: #555555;
+}
