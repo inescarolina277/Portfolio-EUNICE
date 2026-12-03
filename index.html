@@ -2,29 +2,30 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Eunice Activities</title>
   <link rel="stylesheet" href="style.css">
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+
+
 </head>
 <body>
-    <script src="script.js"></script>
- 
- 
+    
   <header class="header">
     <div class="logo">
-    <img src="img/LOGO _ CLAIM positive.png"></img>
+    <img src="img/LOGO _ CLAIM positive.png" alt="Logo da EUNICE European University">
     </div>
   </header>
  
   
   <div class="hero">
  
-    <!-- cartões (a fazer mais tarde, talvez em SVG) -->
+    
     <div class="hero-cartoes">
       <!-- cartões aqui -->
     </div>
  
-    
     <div class="hero-texto">
       <p class="hero-etiqueta">EUNICE ACTIVITIES</p>
       <h1>We met, learned and explored.</h1>
@@ -32,8 +33,7 @@
     </div>
  
 </div>
- 
-  
+   
   <div class="barra-cores">
     <div class="verde"></div>
     <div class="azul"></div>
@@ -61,16 +61,66 @@
       <button class="botao">Digital</button>
     </div>
   </div>
+  <!-- subthemes dropdown -->
+  <div class="filtro-grupo dropdown">
+    <button type="button" class="botao">Subthemes <i class="fa-solid fa-chevron-down"></i></button>
+    <div class="dropdown-menu">
+      <a href="#">All subthemes</a>
+      <a href="#">Team &amp; Mind Sports</a>
+      <a href="#">Wellbeing &amp; Inclusion</a>
+      <a href="#">Sustainabiliity Action</a>
+      <a href="#">European identity &amp; Languages </a>
+      <a href="#">Music, Arts  &amp; Festivals </a>
+      <a href="#">Digital &amp; Gamified Experiences </a>
+      
+    </div>
+  </div>
 
-  <!--Outros filtros svg/para aplicar aqui-->
+  <div class="filtro-grupo">
+    <p class="filtro-titulo">KEY COMPETENCE</p>
+    <!-- utilizar os svgs tag span meramente ilustrativa  -->
+    <div class="competencias">
+      <button type="button" class="competencia cor-verde">
+        <img src="img/icons/cognitive-flexibility.svg" alt="">
+        <span>Cognitive flexibility</span>
+      </button>
+      <button type="button" class="competencia cor-verde">
+        <img src="img/icons/global-intercultural-competence.svg" alt="">
+        <span>Global intercultural competence</span>
+      </button>
+      <button type="button" class="competencia cor-azul">
+        <img src="img/icons/communication.svg" alt="">
+        <span>Communication</span>
+      </button>
+      <button type="button" class="competencia cor-azul">
+        <img src="img/icons/problem-solving.svg" alt="">
+        <span>Problem solving</span>
+      </button>
+      <button type="button" class="competencia cor-azul">
+        <img src="img/icons/technical-competence.svg" alt="">
+        <span>Technical competence</span>
+      </button>
+      <button type="button" class="competencia cor-vermelho">
+        <img src="img/icons/digital-competence.svg" alt="">
+        <span>Digital competence</span>
+      </button>
+      <button type="button" class="competencia cor-amarelo">
+        <img src="img/icons/self-management.svg" alt="">
+        <span>Self-management</span>
+      </button>
+      <button type="button" class="competencia cor-amarelo">
+        <img src="img/icons/teamworking.svg" alt="">
+        <span>Teamworking</span>
+      </button>
+    </div> <!-- fecha .competencias -->
+  </div> <!-- fecha .filtro-grupo -->
 
-
-
-  
+</div> <!-- fecha .filtros -->
   <!-- ATIVIDADES -->
 <div class="atividades">
 
   <div class="atividade">
+    <a href="atividade.html"></a>
     <img src="" alt="">
     <h3>EUNICE week</h3>
     <div class="etiquetas">
@@ -115,17 +165,28 @@
 </div>
  
   
+  <footer class="rodape">
+    <!-- trocar as letras por ícones SVG e o # pelos links reais -->
+    <nav class="redes" aria-label="Social media">
+      <span class="fa-brands fa-facebook-f"></span>
+      <span class="fa-brands fa-linkedin-in"></span>
+      <span class="fa-brands fa-youtube"></span>
+      <span class="fa-brands fa-instagram"></span>
+    </nav>
+
+    <div class="rodape-info">
+      <img src="" alt="Co-funded by the European Union">
+      <div>
+        <p>The content of this website represents the views of the authors only and is their sole responsibility. The European Commission and the Agency do not accept any responsibility for any use that may be made of the information it contains.</p>
+        <p>© 2026 EUNICE. <a href="#">LEGAL NOTICE</a> / <a href="#">PRIVACY POLICY</a></p>
+      </div>
+    </div>
+  </footer>
 
 
 
 
-
-
-
-
-
-
-
+<script src="script.js"></script>
 </body>
 </html>
  
