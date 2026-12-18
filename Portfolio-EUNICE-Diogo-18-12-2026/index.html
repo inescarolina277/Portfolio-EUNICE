@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EUNICE Activities portfolio: events between 2023 and 2027 that brought students together to learn, connect and take part.">
+  <title>Eunice Activities</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <a class="logo" href="index.html">
+      <img src="img/LOGO%20_%20CLAIM%20positive.png" alt="Logo da EUNICE European University">
+    </a>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="hero-cartoes">
+        <!-- TODO: cartões aqui -->
+      </div>
+
+      <div class="hero-texto">
+        <p class="hero-etiqueta">EUNICE ACTIVITIES</p>
+        <h1>We met, learned and explored.</h1>
+        <p class="hero-descricao">The portfolio brought together events between 2023 and 2027, creating opportunities to learn, connect and take part.</p>
+      </div>
+    </section>
+
+    <div class="barra-cores" aria-hidden="true">
+      <div class="verde"></div>
+      <div class="azul"></div>
+      <div class="vermelho"></div>
+      <div class="amarelo"></div>
+    </div>
+
+    <section class="filtros">
+
+      <h2>Activities that brought us together.</h2>
+
+      <input type="search" class="pesquisa" placeholder="Search activities..." aria-label="Search activities">
+
+      <div class="filtro-grupo">
+        <p class="filtro-titulo">CATEGORY</p>
+        <div class="botoes">
+          <button type="button" class="botao ativo" data-categoria="all" aria-pressed="true">All activities</button>
+          <button type="button" class="botao" data-categoria="cultural" aria-pressed="false">Cultural</button>
+          <button type="button" class="botao" data-categoria="sport" aria-pressed="false">Sport</button>
+          <button type="button" class="botao" data-categoria="celebrations" aria-pressed="false">Celebrations</button>
+          <button type="button" class="botao" data-categoria="volunteering" aria-pressed="false">Volunteering</button>
+          <button type="button" class="botao" data-categoria="inclusion" aria-pressed="false">Inclusion</button>
+          <button type="button" class="botao" data-categoria="digital" aria-pressed="false">Digital</button>
+        </div>
+      </div>
+
+      <!-- Subthemes dropdown -->
+      <div class="filtro-grupo dropdown">
+        <button type="button" class="botao dropdown-botao" aria-haspopup="true" aria-expanded="false">
+          <span class="dropdown-rotulo">Subthemes</span> <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+        </button>
+        <div class="dropdown-menu">
+          <a href="#" data-subtema="all">All subthemes</a>
+          <a href="#" data-subtema="team-mind-sports">Team &amp; Mind Sports</a>
+          <a href="#" data-subtema="wellbeing-inclusion">Wellbeing &amp; Inclusion</a>
+          <a href="#" data-subtema="sustainability-action">Sustainability Action</a>
+          <a href="#" data-subtema="european-identity-languages">European identity &amp; Languages</a>
+          <a href="#" data-subtema="music-arts-festivals">Music, Arts &amp; Festivals</a>
+          <a href="#" data-subtema="digital-gamified-experiences">Digital &amp; Gamified Experiences</a>
+        </div>
+      </div>
+
+      <div class="filtro-grupo">
+        <p class="filtro-titulo">KEY COMPETENCE</p>
+        <div class="competencias">
+          <button type="button" class="competencia cor-verde" data-competencia="cognitive-flexibility" aria-pressed="false">
+            <img src="img/icons/cognitive-flexibility.svg" alt="">
+            <span>Cognitive flexibility</span>
+          </button>
+          <button type="button" class="competencia cor-verde" data-competencia="global-intercultural-competence" aria-pressed="false">
+            <img src="img/icons/global-intercultural-competence.svg" alt="">
+            <span>Global intercultural competence</span>
+          </button>
+          <button type="button" class="competencia cor-azul" data-competencia="communication" aria-pressed="false">
+            <img src="img/icons/communication.svg" alt="">
+            <span>Communication</span>
+          </button>
+          <button type="button" class="competencia cor-azul" data-competencia="problem-solving" aria-pressed="false">
+            <img src="img/icons/problem-solving.svg" alt="">
+            <span>Problem solving</span>
+          </button>
+          <button type="button" class="competencia cor-azul" data-competencia="technical-competence" aria-pressed="false">
+            <img src="img/icons/technical-competence.svg" alt="">
+            <span>Technical competence</span>
+          </button>
+          <button type="button" class="competencia cor-vermelho" data-competencia="digital-competence" aria-pressed="false">
+            <img src="img/icons/digital-competence.svg" alt="">
+            <span>Digital competence</span>
+          </button>
+          <button type="button" class="competencia cor-amarelo" data-competencia="self-management" aria-pressed="false">
+            <img src="img/icons/self-management.svg" alt="">
+            <span>Self-management</span>
+          </button>
+          <button type="button" class="competencia cor-amarelo" data-competencia="teamworking" aria-pressed="false">
+            <img src="img/icons/teamworking.svg" alt="">
+            <span>Teamworking</span>
+          </button>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ATIVIDADES
+         data-categoria / data-subtema / data-competencias são usados pelo script.js para filtrar.
+         TODO: preencher data-competencias das restantes atividades e criar as suas páginas de detalhe. -->
+    <section class="atividades" aria-live="polite">
+
+      <article class="atividade" data-categoria="celebrations" data-subtema="music-arts-festivals" data-competencias="global-intercultural-competence communication self-management">
+        <img src="img/eunice-week.jpg" alt="EUNICE week" loading="lazy">
+        <h3><a class="atividade-link" href="atividade.html">EUNICE week</a></h3>
+        <div class="etiquetas">
+          <span class="etiqueta-cor azul">Celebrations ↗</span>
+          <span class="etiqueta-cinza">Music, Arts &amp; Festivals</span>
+        </div>
+      </article>
+
+      <article class="atividade" data-categoria="digital" data-subtema="digital-gamified-experiences" data-competencias="">
+        <img src="img/virtual-escape-room.jpg" alt="Virtual Escape Room" loading="lazy">
+        <h3>Virtual Escape Room</h3>
+        <div class="etiquetas">
+          <span class="etiqueta-cor azul">Digital ↗</span>
+          <span class="etiqueta-cinza">Digital &amp; Gamified Experiences</span>
+        </div>
+      </article>
+
+      <article class="atividade" data-categoria="sport" data-subtema="team-mind-sports" data-competencias="">
+        <img src="img/alliance-games-2024.jpg" alt="Alliance Games 2024" loading="lazy">
+        <h3>Alliance Games 2024</h3>
+        <div class="etiquetas">
+          <span class="etiqueta-cor amarelo">Sport ↗</span>
+          <span class="etiqueta-cinza">Team &amp; Mind Sports</span>
+        </div>
+      </article>
+
+      <article class="atividade" data-categoria="sport" data-subtema="team-mind-sports" data-competencias="">
+        <img src="img/palio-2025.jpg" alt="Palio 2025" loading="lazy">
+        <h3>Palio 2025</h3>
+        <div class="etiquetas">
+          <span class="etiqueta-cor amarelo">Sport ↗</span>
+          <span class="etiqueta-cinza">Team &amp; Mind Sports</span>
+        </div>
+      </article>
+
+    </section>
+
+    <p class="sem-resultados" hidden>No activities match your filters.</p>
+
+  </main>
+
+  <footer class="rodape">
+    <!-- TODO: trocar o # pelos links reais das redes sociais -->
+    <nav class="redes" aria-label="Social media">
+      <a href="#" aria-label="Facebook"><span class="fa-brands fa-facebook-f" aria-hidden="true"></span></a>
+      <a href="#" aria-label="LinkedIn"><span class="fa-brands fa-linkedin-in" aria-hidden="true"></span></a>
+      <a href="#" aria-label="YouTube"><span class="fa-brands fa-youtube" aria-hidden="true"></span></a>
+      <a href="#" aria-label="Instagram"><span class="fa-brands fa-instagram" aria-hidden="true"></span></a>
+    </nav>
+
+    <div class="rodape-info">
+      <img src="img/co-funded-eu.png" alt="Co-funded by the European Union">
+      <div>
+        <p>The content of this website represents the views of the authors only and is their sole responsibility. The European Commission and the Agency do not accept any responsibility for any use that may be made of the information it contains.</p>
+        <p>© 2026 EUNICE. <a href="#">LEGAL NOTICE</a> / <a href="#">PRIVACY POLICY</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
